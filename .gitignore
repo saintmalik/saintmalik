@@ -3,3 +3,5 @@ experience.html
 output/
 .cursor/
 .cursor
+config.bat
+node_modules
